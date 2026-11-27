@@ -1,6 +1,17 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="phevy_dpi — ISP-agnostic DPI bypass for Discord on Windows" width="100%" />
+
 # phevy_dpi
 
+[![Release](https://img.shields.io/github/v/release/phevyy/phevy_dpi?style=for-the-badge&color=b026ff&labelColor=0b0418)](https://github.com/phevyy/phevy_dpi/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/phevyy/phevy_dpi/total?style=for-the-badge&color=ff2bd6&labelColor=0b0418)](https://github.com/phevyy/phevy_dpi/releases)
+![Windows](https://img.shields.io/badge/Windows_10%2F11-0b0418?style=for-the-badge&logoColor=00f0ff)
+[![License](https://img.shields.io/badge/License-GPL--3.0-0b0418?style=for-the-badge)](LICENSE)
+
 **[Türkçe](#türkçe)** · **[English](#english)**
+
+</div>
 
 Discord için operatörden bağımsız DPI atlatma aracı. VPN değildir, ping etkilenmez.
 ISP-agnostic DPI bypass for Discord. Not a VPN, no added latency.
